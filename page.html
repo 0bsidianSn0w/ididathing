@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@ID@</title>
+<style>
+  body { font: 18px/1.5 Georgia, serif; max-width: 38em; margin: 3em auto; padding: 0 1em; color: #111; background: #fff }
+  h1, h2 { font-weight: normal; letter-spacing: .04em }
+  h2 { margin-bottom: 0 }
+  section { border-top: 1px solid #111; margin-top: 2em }
+  pre { border: 1px solid #111; padding: .8em; overflow-x: auto; font-size: 15px }
+  a { color: inherit }
+  .small { font-size: 15px }
+</style>
+<h1>@ID@</h1>
+<p>@DESCRIPTION@ They install with KPM, the Kindle's package manager. Once, over SSH or in kterm on the Kindle:</p>
+<pre>/var/local/kmc/bin/kpm add-repo @ADDRESS@
+/var/local/kmc/bin/kpm update</pre>
+<p>Then install what you like. Names are all lower case. Later, <code>kpm upgrade</code> updates everything.</p>
+@APPS@
+</html>
