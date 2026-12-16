@@ -27,3 +27,7 @@ Build its `.kpkg` with a higher version than last time, then:
 
 The first adds it to the website in `site/`, to look over. The second puts that online. A new app is added the
 same way; its details come from the package. To link its code from the web page, add it to `CODE` in `publish.py`.
+
+## Licence
+
+[MIT](LICENSE), for the tools here. Each app has its own licence.
