@@ -1,0 +1,96 @@
+{
+  "manifest_version": 2,
+  "id": "ididathing",
+  "name": "ididathing",
+  "description": "Apps for jailbroken Kindles.",
+  "packages": {
+    "elver": {
+      "name": "Elver",
+      "author": "awkgnu",
+      "description": "Your Calibre-Web NextGen library, synced with the Kindle's own reader.",
+      "artifacts": [
+        {
+          "url": "packages/elver_0.1.1.kpkg",
+          "version": [
+            0,
+            1,
+            1
+          ],
+          "dependencies": [],
+          "supported_platforms": null
+        },
+        {
+          "url": "packages/elver_0.1.0.kpkg",
+          "version": [
+            0,
+            1,
+            0
+          ],
+          "dependencies": [],
+          "supported_platforms": null
+        }
+      ]
+    },
+    "jellied-eel": {
+      "name": "Jellied Eel",
+      "author": "awkgnu",
+      "description": "Music and audiobooks from Jellyfin, Navidrome, Audiobookshelf or your own files.",
+      "artifacts": [
+        {
+          "url": "packages/jellied-eel_0.2.5.kpkg",
+          "version": [
+            0,
+            2,
+            5
+          ],
+          "dependencies": [],
+          "supported_platforms": null
+        }
+      ]
+    },
+    "kelpie": {
+      "name": "Kelpie",
+      "author": "awkgnu",
+      "description": "KUAL extensions and scriptlets in one launcher, with scriptlets kept out of the library if you like.",
+      "artifacts": [
+        {
+          "url": "packages/kelpie_0.1.1.kpkg",
+          "version": [
+            0,
+            1,
+            1
+          ],
+          "dependencies": [],
+          "supported_platforms": null
+        },
+        {
+          "url": "packages/kelpie_0.1.0.kpkg",
+          "version": [
+            0,
+            1,
+            0
+          ],
+          "dependencies": [],
+          "supported_platforms": null
+        }
+      ]
+    },
+    "liberations": {
+      "name": "Liberations",
+      "author": "awkgnu",
+      "description": "Borrow, renew and return library books, and read them in KOReader.",
+      "artifacts": [
+        {
+          "url": "packages/liberations_0.1.0.kpkg",
+          "version": [
+            0,
+            1,
+            0
+          ],
+          "dependencies": [],
+          "supported_platforms": null
+        }
+      ]
+    }
+  }
+}
