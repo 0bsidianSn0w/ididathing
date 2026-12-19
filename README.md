@@ -5,6 +5,8 @@ My apps for jailbroken Kindles, as a repository for KPM, the Kindle's package ma
 - [Jellied Eel](https://github.com/0bsidianSn0w/Jellied-eel): music and audiobooks from your own server or files.
 - [Liberations](https://github.com/0bsidianSn0w/liberations): borrow library books and read them in KOReader.
 - Elver: your Calibre-Web NextGen library, synced with the Kindle's own reader.
+- [Kelpie](https://github.com/0bsidianSn0w/Kelpie): KUAL extensions and scriptlets in one launcher, with scriptlets kept out of
+  the library if you like.
 
 ## Install
 
@@ -16,6 +18,7 @@ Over SSH, or in kterm on the Kindle:
 /var/local/kmc/bin/kpm install jellied-eel
 /var/local/kmc/bin/kpm install liberations
 /var/local/kmc/bin/kpm install elver
+/var/local/kmc/bin/kpm install kelpie
 ```
 
 ## Release an app

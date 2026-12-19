@@ -22,6 +22,7 @@ ADDRESS = f"https://0bsidiansn0w.github.io/{ID}/manifest.v2.json"
 CODE = {
     "jellied-eel": "https://github.com/0bsidianSn0w/Jellied-eel",
     "liberations": "https://github.com/0bsidianSn0w/liberations",
+    "kelpie": "https://github.com/0bsidianSn0w/Kelpie",
 }
 KEEP = 2  # versions of each app
 HERE = Path(__file__).resolve().parent
