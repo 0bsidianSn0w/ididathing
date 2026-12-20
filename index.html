@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ididathing</title>
+<style>
+  body { font: 18px/1.5 Georgia, serif; max-width: 38em; margin: 3em auto; padding: 0 1em; color: #111; background: #fff }
+  h1, h2 { font-weight: normal; letter-spacing: .04em }
+  h2 { margin-bottom: 0 }
+  section { border-top: 1px solid #111; margin-top: 2em }
+  pre { border: 1px solid #111; padding: .8em; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px }
+  a { color: inherit }
+  .small { font-size: 15px }
+</style>
+<h1>ididathing</h1>
+<p>Apps for jailbroken Kindles. They install with KPM, the Kindle's package manager. Once, over SSH or in kterm on the Kindle:</p>
+<pre>/var/local/kmc/bin/kpm add-repo https://0bsidiansn0w.github.io/ididathing/manifest.v2.json
+/var/local/kmc/bin/kpm update</pre>
+<p>Then install what you like. Names are all lower case. Later, <code>kpm upgrade</code> updates everything.</p>
+<section>
+<h2>Elver</h2>
+<p>Your Calibre-Web NextGen library, synced with the Kindle&#x27;s own reader.</p>
+<pre>/var/local/kmc/bin/kpm install elver</pre>
+<p class="small">Version 0.1.1</p>
+</section>
+<section>
+<h2>Fic &amp; Chips</h2>
+<p>Find, download and convert fanfiction from AO3, FanFiction.net and more.</p>
+<pre>/var/local/kmc/bin/kpm install fic-n-chips</pre>
+<p class="small">Version 0.1.1</p>
+</section>
+<section>
+<h2>Jellied Eel</h2>
+<p>Music and audiobooks from Jellyfin, Navidrome, Audiobookshelf or your own files.</p>
+<pre>/var/local/kmc/bin/kpm install jellied-eel</pre>
+<p class="small">Version 0.2.5 · <a href="https://github.com/0bsidianSn0w/Jellied-eel">Code</a></p>
+</section>
+<section>
+<h2>Kelpie</h2>
+<p>KUAL extensions and scriptlets in one launcher, with scriptlets kept out of the library if you like.</p>
+<pre>/var/local/kmc/bin/kpm install kelpie</pre>
+<p class="small">Version 0.1.2 · <a href="https://github.com/0bsidianSn0w/Kelpie">Code</a></p>
+</section>
+<section>
+<h2>Liberations</h2>
+<p>Borrow, renew and return library books, and read them on your Kindle.</p>
+<pre>/var/local/kmc/bin/kpm install liberations</pre>
+<p class="small">Version 0.2.0 · <a href="https://github.com/0bsidianSn0w/liberations">Code</a></p>
+</section>
+
+</html>
